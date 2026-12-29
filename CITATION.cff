@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software and the source datasets described in RIGHTS.md."
 type: software
 title: "Exact multiscale maps of local percolation in 3D images"
-version: "1.0.0"
+version: "1.0.1"
 repository-code: "https://github.com/1569288490/local-percolation-maps"
 authors:
   - family-names: "Zhu"

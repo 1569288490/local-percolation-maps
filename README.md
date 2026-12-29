@@ -1,12 +1,16 @@
 # Exact multiscale maps of local percolation in 3D images
 
-**Version 1.0.0** · [Source repository](https://github.com/1569288490/local-percolation-maps) · Supplementary material S1
+**Version 1.0.1** · [Source repository](https://github.com/1569288490/local-percolation-maps) · Supplementary material S1
 
 **Reusing slice interfaces for exact multiscale maps of local percolation in 3D images**
 
 Shi'ao Zhu, Shilong Liu and Weidong Xiang. School of Intelligent Manufacturing, Zhanjiang University of Science and Technology, China.
 
 S1 contains the implementation, experiment records, derived percolation maps, input specifications, checksums and analysis scripts. The original micro-CT images are available separately from the providers listed below. A bit in an output map indicates whether a window spans in the tested direction. It does not identify a pore voxel.
+
+## Archived version
+
+Version 1.0.1 updates release metadata and documentation for archiving. All Python scripts, experiment records and derived maps are byte-for-byte identical to version 1.0.0. When using a repository archive, first enter the directory containing this README. The S1.zip release attachment and repository snapshot contain the same files, although their ZIP structure and compressed sizes can differ. Run verify.py to compare the files with SHA256SUMS.
 
 ## Reanalyze the results offline
 
