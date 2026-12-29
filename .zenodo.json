@@ -1,0 +1,36 @@
+{
+  "title": "Exact multiscale maps of local percolation in 3D images",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Zhu, Shi'ao",
+      "affiliation": "School of Intelligent Manufacturing, Zhanjiang University of Science and Technology, Zhanjiang, China"
+    },
+    {
+      "name": "Liu, Shilong",
+      "affiliation": "School of Intelligent Manufacturing, Zhanjiang University of Science and Technology, Zhanjiang, China"
+    },
+    {
+      "name": "Xiang, Weidong",
+      "affiliation": "School of Intelligent Manufacturing, Zhanjiang University of Science and Technology, Zhanjiang, China"
+    }
+  ],
+  "description": "Python implementation of slice-interface reuse for exact six-neighbor percolation maps. Includes benchmark scripts, measured timings, 2,160 bit-packed output maps and analysis code for the study “Reusing slice interfaces for exact multiscale maps of local percolation in 3D images”. No original micro-CT scans are redistributed. The MIT license applies to the original software. See RIGHTS.md for data attribution and terms.",
+  "keywords": [
+    "image analysis",
+    "digital rocks",
+    "connectivity",
+    "percolation",
+    "sliding windows"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17612/F4H1-W124",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open"
+}

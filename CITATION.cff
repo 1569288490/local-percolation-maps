@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and the source datasets described in RIGHTS.md."
+type: software
+title: "Exact multiscale maps of local percolation in 3D images"
+version: "1.0.0"
+repository-code: "https://github.com/1569288490/local-percolation-maps"
+authors:
+  - family-names: "Zhu"
+    given-names: "Shi'ao"
+    affiliation: "School of Intelligent Manufacturing, Zhanjiang University of Science and Technology, Zhanjiang, China"
+  - family-names: "Liu"
+    given-names: "Shilong"
+    affiliation: "School of Intelligent Manufacturing, Zhanjiang University of Science and Technology, Zhanjiang, China"
+  - family-names: "Xiang"
+    given-names: "Weidong"
+    affiliation: "School of Intelligent Manufacturing, Zhanjiang University of Science and Technology, Zhanjiang, China"
